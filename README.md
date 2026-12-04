@@ -1,6 +1,9 @@
 # HCI Data Platform Infrastructure
 
-![An isometric Kubernetes cluster with data platform services](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="An isometric Kubernetes cluster with data platform services">
+</picture>
 
 Helm charts and Kubernetes manifests for the HCI data platform. The repository groups infrastructure by service.
 
